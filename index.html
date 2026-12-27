@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MERCY — Modern &amp; Vintage Fashion House</title>
+  <meta name="description" content="MERCY is a curated modern and vintage clothing house crafted in serene light beige shades, tones, and tints. Shop Men & Women across five editorial genres." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="announce-bar">
+    Complimentary express delivery above ₹1,999 &nbsp;·&nbsp; Use code <strong>MERCY15</strong> for extra 15% off &nbsp;·&nbsp; 14-day effortless returns
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <a href="#/" class="brand-logo" aria-label="MERCY Home">MERCY<span class="dot"></span></a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <div class="nav-item">
+          <a href="#/men" class="nav-link" data-nav="men">Men</a>
+          <div class="mega-menu">
+            <div class="mega-col">
+              <h4>By Genre</h4>
+              <a href="#/shop?gender=men&genre=modern">Modern Minimal</a>
+              <a href="#/shop?gender=men&genre=vintage">Vintage Heritage</a>
+              <a href="#/shop?gender=men&genre=tailored">Tailored Studio</a>
+              <a href="#/shop?gender=men&genre=street">Street &amp; Utility</a>
+              <a href="#/shop?gender=men&genre=resort">Resort &amp; Artisan</a>
+            </div>
+            <div class="mega-col">
+              <h4>Highlights</h4>
+              <a href="#/shop?gender=men&era=Vintage">1970s Archive Edit</a>
+              <a href="#/shop?gender=men&sort=rating">Top Rated Menswear</a>
+              <a href="#/shop?gender=men&sort=price-asc">Value Essentials</a>
+              <a href="#/men">All 10 Men's Pieces →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#/women" class="nav-link" data-nav="women">Women</a>
+          <div class="mega-menu">
+            <div class="mega-col">
+              <h4>By Genre</h4>
+              <a href="#/shop?gender=women&genre=modern">Modern Minimal</a>
+              <a href="#/shop?gender=women&genre=vintage">Vintage Heritage</a>
+              <a href="#/shop?gender=women&genre=tailored">Tailored Studio</a>
+              <a href="#/shop?gender=women&genre=street">Street &amp; Utility</a>
+              <a href="#/shop?gender=women&genre=resort">Resort &amp; Artisan</a>
+            </div>
+            <div class="mega-col">
+              <h4>Highlights</h4>
+              <a href="#/shop?gender=women&era=Vintage">Heirloom Lace &amp; Trench</a>
+              <a href="#/shop?gender=women&sort=rating">Editor's Favourites</a>
+              <a href="#/shop?gender=women&sort=discount">Best Savings</a>
+              <a href="#/women">All 10 Women's Pieces →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#/genre/vintage" class="nav-link accent" data-nav="vintage">Vintage</a>
+        </div>
+        <div class="nav-item">
+          <a href="#/genre/modern" class="nav-link" data-nav="modern">Modern</a>
+        </div>
+        <div class="nav-item">
+          <a href="#/shop" class="nav-link" data-nav="shop">Shop All</a>
+        </div>
+        <div class="nav-item">
+          <a href="#/about" class="nav-link" data-nav="about">Atelier</a>
+        </div>
+      </nav>
+
+      <div class="header-search">
+        <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="global-search" placeholder="Search linen, trench, corduroy, resort..." autocomplete="off" />
+        <div class="search-dropdown" id="search-dropdown"></div>
+      </div>
+
+      <div class="header-actions">
+        <a href="#/account" class="action-btn" title="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+          <span class="lbl">Profile</span>
+        </a>
+        <a href="#/wishlist" class="action-btn" title="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          <span class="lbl">Wishlist</span>
+          <span class="action-badge" id="wishlist-count" style="display:none">0</span>
+        </a>
+        <a href="#/bag" class="action-btn" title="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="lbl">Bag</span>
+          <span class="action-badge" id="bag-count" style="display:none">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-nav-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+      <span class="brand-logo" style="font-size:24px;">MERCY<span class="dot"></span></span>
+      <button id="mobile-close-btn" style="background:none;border:none;font-size:24px;cursor:pointer;color:var(--ink);">×</button>
+    </div>
+    <a href="#/">Home</a>
+    <a href="#/men">Men (10)</a>
+    <a href="#/women">Women (10)</a>
+    <a href="#/genre/modern">Modern Minimal</a>
+    <a href="#/genre/vintage">Vintage Heritage</a>
+    <a href="#/genre/tailored">Tailored Studio</a>
+    <a href="#/genre/street">Street &amp; Utility</a>
+    <a href="#/genre/resort">Resort &amp; Artisan</a>
+    <a href="#/wishlist">Wishlist</a>
+    <a href="#/bag">Shopping Bag</a>
+    <a href="#/orders">Orders</a>
+    <a href="#/account">Profile &amp; Login</a>
+    <a href="#/about">Our Atelier</a>
+  </aside>
+
+  <main id="app"></main>
+
+  <section class="newsletter-band">
+    <div class="container">
+      <p class="section-eyebrow">The MERCY Journal</p>
+      <h2 class="section-title">Early access to seasonal archive drops</h2>
+      <p style="color:var(--ink-muted);max-width:480px;margin:12px auto 0;font-size:14.5px;">Join 18,000+ collectors receiving quiet-luxury lookbooks, restock notes, and private member codes.</p>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="you@example.com" required />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">MERCY.</div>
+          <p>Modern architectural silhouettes &amp; vintage heritage garments crafted exclusively in serene shades, tones, and tints of light beige. Designed for effortless everyday longevity.</p>
+          <div style="margin-top:16px;">
+            <span class="backend-pill" id="backend-status"><span class="live-dot"></span> Initializing API…</span>
+          </div>
+        </div>
+        <div>
+          <h4>Collections</h4>
+          <a href="#/men">Men's Edit (10)</a>
+          <a href="#/women">Women's Edit (10)</a>
+          <a href="#/genre/modern">Modern Minimal</a>
+          <a href="#/genre/vintage">Vintage Heritage</a>
+          <a href="#/genre/tailored">Tailored Studio</a>
+          <a href="#/genre/street">Street &amp; Utility</a>
+          <a href="#/genre/resort">Resort &amp; Artisan</a>
+        </div>
+        <div>
+          <h4>Customer Care</h4>
+          <a href="#/orders">Track Your Order</a>
+          <a href="#/bag">Shopping Bag &amp; Coupons</a>
+          <a href="#/wishlist">Saved Wishlist</a>
+          <a href="#/account">Profile &amp; Addresses</a>
+          <a href="#/about">Sizing &amp; Fabric Care</a>
+        </div>
+        <div>
+          <h4>Atelier Info</h4>
+          <p style="margin:0 0 10px;">Flagship Studio<br />Sector 17 Courtyard, Chandigarh<br />&amp; Kala Ghoda, Mumbai</p>
+          <p style="margin:0;color:#E4C38B;font-family:var(--font-mono);font-size:12px;">care@mercy-atelier.in</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 MERCY Fashion House. All rights reserved.</span>
+        <span>Crafted in Alabaster, Oatmeal &amp; Espresso &nbsp;·&nbsp; Hosted on GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-stack" id="toast-stack"></div>
+  <div id="modal-root"></div>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

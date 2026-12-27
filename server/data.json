@@ -1,0 +1,126 @@
+{
+  "user": null,
+  "users": [],
+  "cart": [
+    {
+      "productId": "m-01",
+      "size": "L",
+      "color": "Oatmeal",
+      "qty": 1
+    }
+  ],
+  "wishlist": [
+    "w-01",
+    "m-03"
+  ],
+  "appliedCoupon": null,
+  "orders": [
+    {
+      "id": "MRC-2026-8412",
+      "createdAt": "2026-12-16T10:25:00Z",
+      "status": "Shipped",
+      "step": 3,
+      "items": [
+        {
+          "productId": "w-03",
+          "name": "Heritage Trench Coat in Trench Beige",
+          "size": "M",
+          "color": "Trench Beige",
+          "qty": 1,
+          "price": 6499,
+          "mrp": 9999,
+          "image": "assets/images/w-03.webp"
+        }
+      ],
+      "subtotal": 6499,
+      "discount": 3500,
+      "couponDiscount": 500,
+      "couponCode": "VINTAGE500",
+      "deliveryFee": 0,
+      "total": 5999,
+      "paymentMethod": "UPI",
+      "address": {
+        "fullName": "Guest Shopper",
+        "phone": "9876543210",
+        "line1": "24 Heritage Courtyard, Sector 17",
+        "city": "Chandigarh",
+        "pincode": "160017"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "m-01",
+      "author": "Aarav M.",
+      "rating": 5,
+      "date": "18 Dec 2026",
+      "title": "Gorgeous linen drape",
+      "body": "The oatmeal shade looks remarkably expensive in daylight. Wore it buttoned over a cream tee in Delhi and got endless compliments.",
+      "verified": true
+    },
+    {
+      "id": "rev-2",
+      "productId": "m-01",
+      "author": "Kabir S.",
+      "rating": 4,
+      "date": "09 Dec 2026",
+      "title": "True relaxed boxy fit",
+      "body": "Fabric feels hefty yet breathable. Take your regular size for that effortless layered look.",
+      "verified": true
+    },
+    {
+      "id": "rev-3",
+      "productId": "m-03",
+      "author": "Rohan D.",
+      "rating": 5,
+      "date": "21 Dec 2026",
+      "title": "Straight out of a 70s archive",
+      "body": "Heavy 8-wale corduroy feels incredible. Buttons and pocket stitching are seriously boutique quality.",
+      "verified": true
+    },
+    {
+      "id": "rev-4",
+      "productId": "w-01",
+      "author": "Meera K.",
+      "rating": 5,
+      "date": "19 Dec 2026",
+      "title": "Liquid champagne perfection",
+      "body": "The bias cut hugs gently without clinging. Zero sheerness and the straps adjust smoothly.",
+      "verified": true
+    },
+    {
+      "id": "rev-5",
+      "productId": "w-03",
+      "author": "Ananya V.",
+      "rating": 5,
+      "date": "14 Dec 2026",
+      "title": "Heirloom trench coat",
+      "body": "Easily rivals trenches three times this price. Gorgeous camel-beige tone and heavy water-repellent gabardine.",
+      "verified": true
+    },
+    {
+      "id": "rev-6",
+      "productId": "w-09",
+      "author": "Simran P.",
+      "rating": 5,
+      "date": "11 Dec 2026",
+      "title": "Dream vacation dress",
+      "body": "Pockets!! Pure flax linen feels cool all afternoon and photographs like butter.",
+      "verified": true
+    }
+  ],
+  "addresses": [
+    {
+      "id": "addr-1",
+      "fullName": "Guest Shopper",
+      "phone": "9876543210",
+      "line1": "24 Heritage Courtyard, Sector 17",
+      "city": "Chandigarh",
+      "state": "Punjab",
+      "pincode": "160017",
+      "label": "Home"
+    }
+  ],
+  "newsletter": []
+}

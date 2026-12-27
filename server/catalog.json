@@ -1,0 +1,1065 @@
+{
+  "genres": [
+    {
+      "slug": "modern",
+      "name": "Modern Minimal",
+      "tagline": "Architectural silhouettes in serene alabaster & oat.",
+      "era": "Modern",
+      "accent": "#9A5B3C",
+      "coverImage": "assets/images/m-01.webp",
+      "altImage": "assets/images/w-01.webp"
+    },
+    {
+      "slug": "vintage",
+      "name": "Vintage Heritage",
+      "tagline": "Heirloom corduroys, laces & timeless archive cuts.",
+      "era": "Vintage",
+      "accent": "#7D5A3B",
+      "coverImage": "assets/images/m-03.webp",
+      "altImage": "assets/images/w-03.webp"
+    },
+    {
+      "slug": "tailored",
+      "name": "Tailored Studio",
+      "tagline": "Sharp unstructured blazers & fluid suiting essentials.",
+      "era": "Modern",
+      "accent": "#46503E",
+      "coverImage": "assets/images/m-05.webp",
+      "altImage": "assets/images/w-05.webp"
+    },
+    {
+      "slug": "street",
+      "name": "Street & Utility",
+      "tagline": "Heavyweight fleece, parachute twill & garment-dyed ease.",
+      "era": "Modern",
+      "accent": "#5E4D3E",
+      "coverImage": "assets/images/m-07.webp",
+      "altImage": "assets/images/w-07.webp"
+    },
+    {
+      "slug": "resort",
+      "name": "Resort & Artisan",
+      "tagline": "Handspun khadi, raw flax linen & sun-washed drape.",
+      "era": "Vintage",
+      "accent": "#B58E4D",
+      "coverImage": "assets/images/m-09.webp",
+      "altImage": "assets/images/w-09.webp"
+    }
+  ],
+  "products": [
+    {
+      "id": "m-01",
+      "sku": "MRC-MN-MOD-01",
+      "name": "Oatmeal Linen Overshirt",
+      "brand": "MERCY Atelier",
+      "gender": "men",
+      "genre": "modern",
+      "era": "Modern",
+      "category": "Shirts & Overshirts",
+      "price": 2899,
+      "mrp": 4499,
+      "rating": 4.7,
+      "ratingCount": 318,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "Oatmeal",
+          "hex": "#DFD2BE"
+        },
+        {
+          "name": "Warm Sand",
+          "hex": "#CBB89D"
+        },
+        {
+          "name": "Espresso",
+          "hex": "#3B3028"
+        }
+      ],
+      "image": "assets/images/m-01.webp",
+      "badge": "Bestseller",
+      "stock": 24,
+      "fabric": "100% Belgian Flax Linen (195 GSM)",
+      "fit": "Relaxed Boxy Fit",
+      "care": "Cold gentle machine wash. Dry flat in shade.",
+      "description": "Cut with dropped shoulders and twin architectural welt pockets, this breathable oatmeal overshirt layers effortlessly over tonal tees or crisp collared shirts.",
+      "highlights": [
+        "Pre-washed for zero shrinkage",
+        "Natural corozo nut buttons",
+        "Single-needle French seams",
+        "Year-round breathable weave"
+      ]
+    },
+    {
+      "id": "m-02",
+      "sku": "MRC-MN-MOD-02",
+      "name": "Sandstone Pleated Wide Trousers",
+      "brand": "MERCY Studio",
+      "gender": "men",
+      "genre": "modern",
+      "era": "Modern",
+      "category": "Trousers",
+      "price": 3199,
+      "mrp": 4999,
+      "rating": 4.6,
+      "ratingCount": 204,
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        {
+          "name": "Sandstone",
+          "hex": "#D8C7AF"
+        },
+        {
+          "name": "Putty Grey",
+          "hex": "#BEB6A8"
+        },
+        {
+          "name": "Dark Taupe",
+          "hex": "#6E6153"
+        }
+      ],
+      "image": "assets/images/m-02.webp",
+      "badge": "Trending",
+      "stock": 19,
+      "fabric": "68% Tencel Lyocell, 32% Organic Cotton Twill",
+      "fit": "High-Waist Wide Leg",
+      "care": "Gentle cold wash. Steam press on low heat.",
+      "description": "Fluid double-pleat trousers tailored with crisp forward creases and an extended tab waistband for refined modern movement.",
+      "highlights": [
+        "Deep double front pleats",
+        "Hidden interior waist adjusters",
+        "Breathable Tencel drape",
+        "Reinforced cuff hem"
+      ]
+    },
+    {
+      "id": "m-03",
+      "sku": "MRC-MN-VIN-03",
+      "name": "1970s Corduroy Chore Jacket",
+      "brand": "MERCY Archive",
+      "gender": "men",
+      "genre": "vintage",
+      "era": "Vintage",
+      "category": "Jackets",
+      "price": 4499,
+      "mrp": 6999,
+      "rating": 4.8,
+      "ratingCount": 412,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Warm Camel",
+          "hex": "#B98D5B"
+        },
+        {
+          "name": "Biscuit Beige",
+          "hex": "#D6BEA0"
+        },
+        {
+          "name": "Roasted Umber",
+          "hex": "#5A3E2B"
+        }
+      ],
+      "image": "assets/images/m-03.webp",
+      "badge": "Archive Icon",
+      "stock": 14,
+      "fabric": "100% Heavyweight 8-Wale Cotton Corduroy (380 GSM)",
+      "fit": "Classic Workwear Fit",
+      "care": "Dry clean recommended or cold hand wash inside out.",
+      "description": "Inspired by 1970s European studio coats, crafted in plush wide-wale corduroy that develops rich patina with every season.",
+      "highlights": [
+        "Oversized patch utility pockets",
+        "Mottled tortoiseshell buttons",
+        "Soft brushed cotton lining",
+        "Locker loop at interior neck"
+      ]
+    },
+    {
+      "id": "m-04",
+      "sku": "MRC-MN-VIN-04",
+      "name": "Heritage Cable-Knit Wool Vest",
+      "brand": "MERCY Archive",
+      "gender": "men",
+      "genre": "vintage",
+      "era": "Vintage",
+      "category": "Knitwear",
+      "price": 2599,
+      "mrp": 3999,
+      "rating": 4.5,
+      "ratingCount": 169,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Raw Cream",
+          "hex": "#F1E8D8"
+        },
+        {
+          "name": "Oat Fleck",
+          "hex": "#D9CBB5"
+        },
+        {
+          "name": "Moss Olive",
+          "hex": "#59604B"
+        }
+      ],
+      "image": "assets/images/m-04.webp",
+      "badge": "Vintage Edit",
+      "stock": 28,
+      "fabric": "70% Merino Wool, 30% Combed Cotton",
+      "fit": "Regular Layering Fit",
+      "care": "Hand wash cold with wool detergent. Dry flat.",
+      "description": "A heirloom diamond-and-cable knitted sweater vest echoing vintage campus elegance, ideal layered over poplin shirts.",
+      "highlights": [
+        "Three-dimensional rope cable stitch",
+        "Ribbed V-neck and armholes",
+        "Non-itch merino cotton blend",
+        "Naturally breathable warmth"
+      ]
+    },
+    {
+      "id": "m-05",
+      "sku": "MRC-MN-TAL-05",
+      "name": "Double-Breasted Taupe Blazer",
+      "brand": "MERCY Bespoke",
+      "gender": "men",
+      "genre": "tailored",
+      "era": "Modern",
+      "category": "Blazers",
+      "price": 6999,
+      "mrp": 10999,
+      "rating": 4.9,
+      "ratingCount": 127,
+      "sizes": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "colors": [
+        {
+          "name": "Warm Taupe",
+          "hex": "#A89782"
+        },
+        {
+          "name": "Stone Linen",
+          "hex": "#DDD2C1"
+        },
+        {
+          "name": "Dark Espresso",
+          "hex": "#2E251F"
+        }
+      ],
+      "image": "assets/images/m-05.webp",
+      "badge": "Limited Run",
+      "stock": 9,
+      "fabric": "85% Virgin Wool, 15% Mulberry Silk Hopsack",
+      "fit": "Tailored Soft-Shoulder Fit",
+      "care": "Dry clean only. Store on broad cedar hanger.",
+      "description": "Unstructured Italian-cut double-breasted blazer with sweeping peak lapels and half-canvas chest drape for effortless authority.",
+      "highlights": [
+        "Half-canvas breathable construction",
+        "Functional surgeon cuffs",
+        "Horn buttons with matte finish",
+        "Bemberg cupro half lining"
+      ]
+    },
+    {
+      "id": "m-06",
+      "sku": "MRC-MN-TAL-06",
+      "name": "Ecru Silk-Cotton Band Collar Shirt",
+      "brand": "MERCY Bespoke",
+      "gender": "men",
+      "genre": "tailored",
+      "era": "Modern",
+      "category": "Shirts & Overshirts",
+      "price": 2499,
+      "mrp": 3799,
+      "rating": 4.6,
+      "ratingCount": 284,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "Ecru Pearl",
+          "hex": "#F3ECE0"
+        },
+        {
+          "name": "Warm Ivory",
+          "hex": "#FAF5EB"
+        },
+        {
+          "name": "Clay Beige",
+          "hex": "#C6B099"
+        }
+      ],
+      "image": "assets/images/m-06.webp",
+      "badge": "New Season",
+      "stock": 31,
+      "fabric": "72% Long-Staple Egyptian Cotton, 28% Silk",
+      "fit": "Tailored Slim-Straight",
+      "care": "Cold delicate wash or dry clean. Warm iron.",
+      "description": "A luminous band-collar shirt bridging minimalist eveningwear and modern Indian heritage with concealed mother-of-pearl placket.",
+      "highlights": [
+        "Concealed button placket",
+        "Soft curved shirttail hem",
+        "Lustrous silk-cotton handfeel",
+        "Crisp double-fused mandarin collar"
+      ]
+    },
+    {
+      "id": "m-07",
+      "sku": "MRC-MN-STR-07",
+      "name": "Relaxed Bone Linen Shacket",
+      "brand": "MERCY District",
+      "gender": "men",
+      "genre": "street",
+      "era": "Modern",
+      "category": "Jackets & Shackets",
+      "price": 2799,
+      "mrp": 4299,
+      "rating": 4.8,
+      "ratingCount": 519,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "Bone Beige",
+          "hex": "#E8E0D2"
+        },
+        {
+          "name": "Washed Oat",
+          "hex": "#D3C7B4"
+        },
+        {
+          "name": "Mocha Ash",
+          "hex": "#5D4F44"
+        }
+      ],
+      "image": "assets/images/m-07.webp",
+      "badge": "Bestseller",
+      "stock": 42,
+      "fabric": "100% Brushed Organic Linen-Cotton (290 GSM)",
+      "fit": "Oversized Boxy Drop-Shoulder",
+      "care": "Machine wash cold separately. Dry flat.",
+      "description": "Sculpted relaxed streetwear shacket cut slightly cropped with tonal corozo buttons and effortless layer volume.",
+      "highlights": [
+        "Zero-pill 420 GSM heavyweight fleece",
+        "Double-layered structured hood",
+        "Garment-dyed soft matte tone",
+        "Hidden side seam phone pocket"
+      ]
+    },
+    {
+      "id": "m-08",
+      "sku": "MRC-MN-STR-08",
+      "name": "Stone Pleated Utility Chinos",
+      "brand": "MERCY District",
+      "gender": "men",
+      "genre": "street",
+      "era": "Modern",
+      "category": "Trousers",
+      "price": 2699,
+      "mrp": 4199,
+      "rating": 4.5,
+      "ratingCount": 238,
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        {
+          "name": "Stone Khaki",
+          "hex": "#CFC3AF"
+        },
+        {
+          "name": "Parchment",
+          "hex": "#E4DAC8"
+        },
+        {
+          "name": "Olive Drab",
+          "hex": "#5C614E"
+        }
+      ],
+      "image": "assets/images/m-08.webp",
+      "badge": "Hot Drop",
+      "stock": 22,
+      "fabric": "100% Washed Cotton Ripstop Twill (260 GSM)",
+      "fit": "Relaxed Tapered / Wide",
+      "care": "Cold machine wash. Line dry.",
+      "description": "Garment-dyed utility cargo engineered with articulated knee pleats, bellows flap pockets, and toggle ankle cinches.",
+      "highlights": [
+        "Six functional utility pockets",
+        "Articulated knee volume pleats",
+        "Adjustable ankle bungee cord",
+        "Enzyme-washed broken-in feel"
+      ]
+    },
+    {
+      "id": "m-09",
+      "sku": "MRC-MN-RES-09",
+      "name": "Courtyard Flax Linen Suit Set",
+      "brand": "MERCY Coast",
+      "gender": "men",
+      "genre": "resort",
+      "era": "Vintage",
+      "category": "Shirts & Overshirts",
+      "price": 2199,
+      "mrp": 3499,
+      "rating": 4.7,
+      "ratingCount": 193,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Chalk Linen",
+          "hex": "#F3EEE3"
+        },
+        {
+          "name": "Warm Sand",
+          "hex": "#DACBB5"
+        },
+        {
+          "name": "Terracotta",
+          "hex": "#A46447"
+        }
+      ],
+      "image": "assets/images/m-09.webp",
+      "badge": "Resort Pick",
+      "stock": 27,
+      "fabric": "65% Linen, 35% Viscose Jacquard",
+      "fit": "Relaxed Vacation Fit",
+      "care": "Cold gentle wash. Dry on hanger.",
+      "description": "Airy mid-century resort shirt accented with delicate tonal geometric embroidery along the chest panel and hem.",
+      "highlights": [
+        "Retro open camp collar",
+        "Tonal threadwork embroidery",
+        "Straight hem with side vents",
+        "Coconut shell buttons"
+      ]
+    },
+    {
+      "id": "m-10",
+      "sku": "MRC-MN-RES-10",
+      "name": "Heritage Corduroy & Knit Archive",
+      "brand": "MERCY Coast",
+      "gender": "men",
+      "genre": "resort",
+      "era": "Vintage",
+      "category": "Ethnic & Resort",
+      "price": 2399,
+      "mrp": 3699,
+      "rating": 4.8,
+      "ratingCount": 341,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "Raw Ivory",
+          "hex": "#F7F2E8"
+        },
+        {
+          "name": "Natural Khadi",
+          "hex": "#E1D4BE"
+        },
+        {
+          "name": "Sage Mist",
+          "hex": "#B9C0B0"
+        }
+      ],
+      "image": "assets/images/m-10.webp",
+      "badge": "Handloom",
+      "stock": 33,
+      "fabric": "100% Handspun Cotton-Linen Khadi",
+      "fit": "Easy Relaxed Fit",
+      "care": "Hand wash cold separately. Mild starch optional.",
+      "description": "Artisan-woven mid-length kurta combining coastal resort ease with classic North Indian craftsmanship and subtle pintuck placket.",
+      "highlights": [
+        "Breathable handloom khadi weave",
+        "Deep hidden in-seam pockets",
+        "Tonal pintuck front detail",
+        "Naturally cooling fibers"
+      ]
+    },
+    {
+      "id": "w-01",
+      "sku": "MRC-WM-MOD-01",
+      "name": "Champagne Satin Slip Midi Dress",
+      "brand": "MERCY Atelier",
+      "gender": "women",
+      "genre": "modern",
+      "era": "Modern",
+      "category": "Dresses",
+      "price": 3899,
+      "mrp": 5999,
+      "rating": 4.9,
+      "ratingCount": 486,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Champagne",
+          "hex": "#E8DAC2"
+        },
+        {
+          "name": "Soft Pearl",
+          "hex": "#F4EFE7"
+        },
+        {
+          "name": "Warm Bronze",
+          "hex": "#9A785A"
+        }
+      ],
+      "image": "assets/images/w-01.webp",
+      "badge": "Bestseller",
+      "stock": 18,
+      "fabric": "100% Heavyweight Matte Mulberry Satin",
+      "fit": "Bias-Cut Skimming Fit",
+      "care": "Dry clean or cold delicate hand wash. Steam only.",
+      "description": "Cut on the true bias to skim every contour fluidly, this champagne satin midi dress transitions effortlessly from sunlit brunch to gallery evenings.",
+      "highlights": [
+        "True 45° bias drape construction",
+        "Adjustable fine silk rouleau straps",
+        "Cowl neckline with double facing",
+        "No-sheer 22-momme matte finish"
+      ]
+    },
+    {
+      "id": "w-02",
+      "sku": "MRC-WM-MOD-02",
+      "name": "Soft Pearl Cowl Satin Top",
+      "brand": "MERCY Studio",
+      "gender": "women",
+      "genre": "modern",
+      "era": "Modern",
+      "category": "Co-ords",
+      "price": 3499,
+      "mrp": 5499,
+      "rating": 4.7,
+      "ratingCount": 295,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Alabaster",
+          "hex": "#F5EFE5"
+        },
+        {
+          "name": "Latte Beige",
+          "hex": "#D3C2AA"
+        },
+        {
+          "name": "Cocoa",
+          "hex": "#5E4B3E"
+        }
+      ],
+      "image": "assets/images/w-02.webp",
+      "badge": "New Season",
+      "stock": 22,
+      "fabric": "78% Organic Viscose, 22% Fine Polyamide Rib",
+      "fit": "Sculpted Top + Wide Trouser",
+      "care": "Cold wash inside laundry bag. Dry flat.",
+      "description": "Two-piece minimalist studio set pairing an asymmetric sculpted knit top with fluid elasticated wide-leg lounge trousers.",
+      "highlights": [
+        "Two-piece versatile styling set",
+        "Soft sculpting vertical rib knit",
+        "No-roll high-rise waistband",
+        "Travel-friendly crease resistance"
+      ]
+    },
+    {
+      "id": "w-03",
+      "sku": "MRC-WM-VIN-03",
+      "name": "Heritage Trench Coat in Trench Beige",
+      "brand": "MERCY Archive",
+      "gender": "women",
+      "genre": "vintage",
+      "era": "Vintage",
+      "category": "Coats & Jackets",
+      "price": 6499,
+      "mrp": 9999,
+      "rating": 4.9,
+      "ratingCount": 374,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Trench Beige",
+          "hex": "#CBB898"
+        },
+        {
+          "name": "Stone Khaki",
+          "hex": "#D9CDB8"
+        },
+        {
+          "name": "Espresso",
+          "hex": "#3B2F27"
+        }
+      ],
+      "image": "assets/images/w-03.webp",
+      "badge": "Archive Icon",
+      "stock": 11,
+      "fabric": "100% Water-Repellent Combed Cotton Gabardine",
+      "fit": "Belted Classic Longline",
+      "care": "Dry clean only. Cool iron under pressing cloth.",
+      "description": "Our signature mid-century silhouette complete with storm flap, belted cuffs, horn buckle tie, and crisp tonal satin lining.",
+      "highlights": [
+        "Weather-treated tightly woven gabardine",
+        "Detachable waist tie with horn buckle",
+        "Classic double-breasted storm yoke",
+        "Deep welt handwarmer pockets"
+      ]
+    },
+    {
+      "id": "w-04",
+      "sku": "MRC-WM-VIN-04",
+      "name": "Edwardian Lace-Trim Blouse",
+      "brand": "MERCY Archive",
+      "gender": "women",
+      "genre": "vintage",
+      "era": "Vintage",
+      "category": "Tops & Blouses",
+      "price": 2699,
+      "mrp": 4199,
+      "rating": 4.6,
+      "ratingCount": 248,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Antique Cream",
+          "hex": "#F6EEE0"
+        },
+        {
+          "name": "Chalk White",
+          "hex": "#FAF7F1"
+        },
+        {
+          "name": "Dusty Rose Beige",
+          "hex": "#DEC8BC"
+        }
+      ],
+      "image": "assets/images/w-04.webp",
+      "badge": "Vintage Edit",
+      "stock": 25,
+      "fabric": "100% Sheer-Lined Cotton Voile & Cluny Lace",
+      "fit": "Romantic Relaxed Fit",
+      "care": "Hand wash cold. Hang dry and steam gently.",
+      "description": "Delicate heirloom blouse featuring fine vertical pintucks, scalloped cotton lace inserts, and genuine freshwater pearl buttons.",
+      "highlights": [
+        "Hand-finished front pintuck pleats",
+        "Breathable cotton camisole lining",
+        "Genuine mother-of-pearl buttons",
+        "Slightly puffed buttoned cuff"
+      ]
+    },
+    {
+      "id": "w-05",
+      "sku": "MRC-WM-TAL-05",
+      "name": "Espresso & Sand Wool Suit Blazer",
+      "brand": "MERCY Bespoke",
+      "gender": "women",
+      "genre": "tailored",
+      "era": "Modern",
+      "category": "Blazers",
+      "price": 5799,
+      "mrp": 8999,
+      "rating": 4.8,
+      "ratingCount": 162,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Warm Sand",
+          "hex": "#CFC0AA"
+        },
+        {
+          "name": "Espresso",
+          "hex": "#3A2E26"
+        },
+        {
+          "name": "Oat Tweed",
+          "hex": "#E1D6C5"
+        }
+      ],
+      "image": "assets/images/w-05.webp",
+      "badge": "Editor Pick",
+      "stock": 13,
+      "fabric": "75% Merino Wool Blend, 25% Viscose Suiting",
+      "fit": "Structured Boyfriend Silhouette",
+      "care": "Dry clean only.",
+      "description": "Power dressing softened in warm neutrals — sharply padded shoulders meet a fluid elongated waist and brushed bronze hardware.",
+      "highlights": [
+        "Crisp sculpted shoulder padding",
+        "Smooth striped cupro sleeve lining",
+        "Single-breasted notched lapel",
+        "Interior pocket for essentials"
+      ]
+    },
+    {
+      "id": "w-06",
+      "sku": "MRC-WM-TAL-06",
+      "name": "Ivory High-Waist Palazzo Trousers",
+      "brand": "MERCY Bespoke",
+      "gender": "women",
+      "genre": "tailored",
+      "era": "Modern",
+      "category": "Trousers",
+      "price": 2999,
+      "mrp": 4699,
+      "rating": 4.7,
+      "ratingCount": 309,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Warm Ivory",
+          "hex": "#F4EDE2"
+        },
+        {
+          "name": "Desert Taupe",
+          "hex": "#B9A892"
+        },
+        {
+          "name": "Charcoal Brown",
+          "hex": "#3E3630"
+        }
+      ],
+      "image": "assets/images/w-06.webp",
+      "badge": "Trending",
+      "stock": 29,
+      "fabric": "Heavyweight Tri-Blend Crepe (270 GSM)",
+      "fit": "Ultra-Flattering High-Waist Wide",
+      "care": "Cold delicate machine wash. Iron inside out.",
+      "description": "Elongating wide-leg palazzo tailored with crisp pressed center creases and a smooth contoured waistband for all-day poise.",
+      "highlights": [
+        "Non-sheer lined ivory drape",
+        "Side invisible YKK zipper",
+        "Pressed permanent crease lines",
+        "Pairs seamlessly with blazers or knits"
+      ]
+    },
+    {
+      "id": "w-07",
+      "sku": "MRC-WM-STR-07",
+      "name": "Courtyard Light Trench Duster",
+      "brand": "MERCY District",
+      "gender": "women",
+      "genre": "street",
+      "era": "Modern",
+      "category": "Coats & Jackets",
+      "price": 4199,
+      "mrp": 6499,
+      "rating": 4.8,
+      "ratingCount": 263,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Parchment",
+          "hex": "#E4DAC8"
+        },
+        {
+          "name": "Caramel Tan",
+          "hex": "#B48860"
+        },
+        {
+          "name": "Olive Sage",
+          "hex": "#636B58"
+        }
+      ],
+      "image": "assets/images/w-07.webp",
+      "badge": "Hot Drop",
+      "stock": 16,
+      "fabric": "100% Brushed Cotton Twill with Quilted Lining",
+      "fit": "Cropped Balloon Oversized",
+      "care": "Dry clean or gentle cold wash.",
+      "description": "A modern take on the flight jacket featuring curved balloon sleeves, chunky tonal ribbing, and brushed bronze snap placket.",
+      "highlights": [
+        "Voluminous sculpted sleeve cut",
+        "Wind-resistant brushed twill shell",
+        "Concealed interior zip pocket",
+        "Matte antique brass hardware"
+      ]
+    },
+    {
+      "id": "w-08",
+      "sku": "MRC-WM-STR-08",
+      "name": "Belted Gabardine Longline Skirt",
+      "brand": "MERCY District",
+      "gender": "women",
+      "genre": "street",
+      "era": "Modern",
+      "category": "Trousers",
+      "price": 2899,
+      "mrp": 4499,
+      "rating": 4.6,
+      "ratingCount": 221,
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "colors": [
+        {
+          "name": "Washed Latte",
+          "hex": "#D3C0AA"
+        },
+        {
+          "name": "Ecru Denim",
+          "hex": "#ECE5D8"
+        },
+        {
+          "name": "Mocha Tint",
+          "hex": "#8A7460"
+        }
+      ],
+      "image": "assets/images/w-08.webp",
+      "badge": "Trending",
+      "stock": 21,
+      "fabric": "100% Rigid Non-Stretch Cotton Denim (13 oz)",
+      "fit": "Mid-Rise Wide Carpenter",
+      "care": "Machine wash cold inside out. Air dry.",
+      "description": "Vintage-washed ecru carpenter denim shaped with subtle wide-leg curvature, contrast ecru topstitching, and streamlined cargo tabs.",
+      "highlights": [
+        "Authentic 13 oz rigid cotton denim",
+        "Vintage enzyme stone wash",
+        "Hammer loop & ruler side pocket",
+        "Copper-tone engraved rivets"
+      ]
+    },
+    {
+      "id": "w-09",
+      "sku": "MRC-WM-RES-09",
+      "name": "Travertine Satin & Coat Edit",
+      "brand": "MERCY Coast",
+      "gender": "women",
+      "genre": "resort",
+      "era": "Vintage",
+      "category": "Dresses",
+      "price": 4299,
+      "mrp": 6799,
+      "rating": 4.9,
+      "ratingCount": 389,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Raw Flax",
+          "hex": "#E3D7C3"
+        },
+        {
+          "name": "Soft Alabaster",
+          "hex": "#F5F0E6"
+        },
+        {
+          "name": "Terracotta Clay",
+          "hex": "#B4694D"
+        }
+      ],
+      "image": "assets/images/w-09.webp",
+      "badge": "Resort Pick",
+      "stock": 15,
+      "fabric": "100% European Pure Linen (170 GSM)",
+      "fit": "Smocked Bodice, Flowing Tiered Skirt",
+      "care": "Gentle cold wash. Dry in shade to retain softness.",
+      "description": "Sun-washed summer heirloom featuring a sculpted square neckline, flexible smocked back bodice, and airy ankle-grazing linen tiers.",
+      "highlights": [
+        "Deep concealed side pockets",
+        "Breathable pure European flax",
+        "Elasticated smocked comfort back",
+        "Lined bodice for confident wear"
+      ]
+    },
+    {
+      "id": "w-10",
+      "sku": "MRC-WM-RES-10",
+      "name": "Heirloom Belted Archive Coat",
+      "brand": "MERCY Coast",
+      "gender": "women",
+      "genre": "resort",
+      "era": "Vintage",
+      "category": "Ethnic & Resort",
+      "price": 3299,
+      "mrp": 5199,
+      "rating": 4.8,
+      "ratingCount": 277,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Sand Khadi",
+          "hex": "#E6DAC6"
+        },
+        {
+          "name": "Ivory Mist",
+          "hex": "#F7F3EB"
+        },
+        {
+          "name": "Desert Sage",
+          "hex": "#BEC4B4"
+        }
+      ],
+      "image": "assets/images/w-10.webp",
+      "badge": "Handloom",
+      "stock": 20,
+      "fabric": "100% Handwoven Khadi Cotton Mulmul",
+      "fit": "Free-Flowing Belted Wrap Set",
+      "care": "Hand wash gently with mild soap.",
+      "description": "Artisanal resort co-ord uniting breezy belted kaftan drapery with straight tapered lounge trousers in featherlight neutral khadi.",
+      "highlights": [
+        "Hand-spun zero-electricity khadi",
+        "Braided self-fabric waist belt",
+        "Tonal hand-knotted tassel trim",
+        "Featherlight humid-weather comfort"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "m-01",
+      "author": "Aarav M.",
+      "rating": 5,
+      "date": "18 Dec 2026",
+      "title": "Gorgeous linen drape",
+      "body": "The oatmeal shade looks remarkably expensive in daylight. Wore it buttoned over a cream tee in Delhi and got endless compliments.",
+      "verified": true
+    },
+    {
+      "id": "rev-2",
+      "productId": "m-01",
+      "author": "Kabir S.",
+      "rating": 4,
+      "date": "09 Dec 2026",
+      "title": "True relaxed boxy fit",
+      "body": "Fabric feels hefty yet breathable. Take your regular size for that effortless layered look.",
+      "verified": true
+    },
+    {
+      "id": "rev-3",
+      "productId": "m-03",
+      "author": "Rohan D.",
+      "rating": 5,
+      "date": "21 Dec 2026",
+      "title": "Straight out of a 70s archive",
+      "body": "Heavy 8-wale corduroy feels incredible. Buttons and pocket stitching are seriously boutique quality.",
+      "verified": true
+    },
+    {
+      "id": "rev-4",
+      "productId": "w-01",
+      "author": "Meera K.",
+      "rating": 5,
+      "date": "19 Dec 2026",
+      "title": "Liquid champagne perfection",
+      "body": "The bias cut hugs gently without clinging. Zero sheerness and the straps adjust smoothly.",
+      "verified": true
+    },
+    {
+      "id": "rev-5",
+      "productId": "w-03",
+      "author": "Ananya V.",
+      "rating": 5,
+      "date": "14 Dec 2026",
+      "title": "Heirloom trench coat",
+      "body": "Easily rivals trenches three times this price. Gorgeous camel-beige tone and heavy water-repellent gabardine.",
+      "verified": true
+    },
+    {
+      "id": "rev-6",
+      "productId": "w-09",
+      "author": "Simran P.",
+      "rating": 5,
+      "date": "11 Dec 2026",
+      "title": "Dream vacation dress",
+      "body": "Pockets!! Pure flax linen feels cool all afternoon and photographs like butter.",
+      "verified": true
+    }
+  ]
+}
